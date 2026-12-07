@@ -1,0 +1,1 @@
+{"hypothesis":"A minimal short-body quadruped with pure pitch (make_pitch) joints and long single-segment legs will stride efficiently on flat terrain, avoiding the swing-joint waste that plateaued prior designs.","action":{"type":"craft","rule_sequence":[0,1,2,3,4,4,10,14,10,14,5,5,8,8]}}

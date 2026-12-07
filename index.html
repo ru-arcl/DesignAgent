@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+        content="DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design (AAAI 2027).">
+  <meta property="og:title" content="DesignAgent (AAAI 2027)">
+  <meta property="og:description"
+        content="A model-agnostic agentic search framework that separates LLM strategic reasoning from grammar-aware design tools, evaluated on the twelve-terrain DesignArena benchmark.">
+  <meta property="og:image" content="static/images/teaser.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Serif+4:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/style.css">
+</head>
+<body class="paper-grid">
+
+  <!-- ===== Top navigation ===== -->
+  <nav class="topnav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top">DesignAgent</a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Menu">&#9776;</label>
+      <ul class="nav-links">
+        <li><a href="#abstract">Abstract</a></li>
+        <li><a href="#method">Method</a></li>
+        <li><a href="#designarena">DesignArena</a></li>
+        <li><a href="#results">Results</a></li>
+        <li><a href="#bibtex">BibTeX</a></li>
+        <li><a href="https://github.com/ru-arcl/DesignAgent" class="nav-cta">Code</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Hero / Title ===== -->
+  <header class="hero" id="top">
+    <div class="container">
+      <p class="venue">AAAI 2027</p>
+      <h1 class="title">DesignAgent</h1>
+      <h2 class="subtitle">Efficient and Adaptive Search Framework<br>for Robot Morphology Design</h2>
+
+      <div class="authors">
+        <span class="author"><a href="https://litaoliu01.github.io/">Litao Liu</a></span>
+        <span class="author">Pengfei Yi</span>
+        <span class="author">Enze Yuan</span>
+        <span class="author">Zilin Yuan</span>
+        <span class="author">Haoran Du</span>
+        <span class="author">Ishaan Myrie</span>
+        <span class="author"><a href="https://scholar.google.com/citations?user=J0nXM5UAAAAJ&hl=en&authuser=1">Yifan Han</a></span>
+        <span class="author">Wenbo Yu</span>
+        <span class="author">Xiyu Ke</span>
+        <span class="author"><a href="https://arc-l.github.io/">Jingjin Yu</a></span>
+      </div>
+
+      <!-- ===== Paper and project links ===== -->
+      <div class="links">
+        <a class="link-btn disabled" href="#" id="paper-link" aria-disabled="true">
+          <span class="icon">&#128196;</span> Paper (coming soon)
+        </a>
+        <a class="link-btn" href="https://github.com/ru-arcl/DesignAgent" id="code-link">
+          <span class="icon">&#128187;</span> Code
+        </a>
+        <a class="link-btn" href="#overview" id="video-link">
+          <span class="icon">&#127909;</span> Video
+        </a>
+        <a class="link-btn" href="#designarena" id="arena-link">
+          <span class="icon">&#9968;</span> DesignArena
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Overview video ===== -->
+  <section class="section teaser" id="overview">
+    <div class="container">
+      <figure>
+        <video class="hero-video" controls playsinline preload="metadata"
+               poster="static/images/overview_poster.jpg">
+          <source src="static/videos/DesignAgent-overview.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>
+          <strong>DesignAgent overview video.</strong>
+          Motivation, the agentic search loop, the DesignArena benchmark, and the best robot designs
+          found on each of the twelve terrains.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== Abstract ===== -->
+  <section class="section" id="abstract">
+    <div class="container narrow">
+      <h2 class="section-title">Abstract</h2>
+      <p class="abstract">
+        Designing high-performing artifacts under hard validity constraints and expensive evaluations
+        remains challenging. LLM-based methods often spend substantial tokens on low-level design edits,
+        whereas specialized optimizers typically require offline data collection and model training. We
+        present <strong>DesignAgent</strong>, a model-agnostic agentic search framework that separates
+        strategic reasoning from low-level design operations. At each iteration, the LLM formulates a
+        testable design hypothesis and selects a high-level search action, while grammar-aware tools
+        generate, validate, and evaluate candidate designs. We instantiate DesignAgent for robot
+        morphology design in RoboGrammar and introduce <strong>DesignArena</strong>, a controlled
+        benchmark that compares methods under a shared grammar, controller, terrain, and evaluation
+        budget. On FlatTerrain, DesignAgent with Claude Opus 4.8 achieves a reward of 6.12, while the
+        best-performing open-weight model reaches 6.07. Both outperform GLSO, the strongest baseline,
+        which reaches 5.70, without requiring offline data collection or model pretraining. DesignAgent
+        achieves an approximately 18&times; setup-inclusive speedup over GLSO and reduces LLM token usage
+        per simulation by approximately 17&times; compared with a pure LLM-based search method. A learned
+        experience gate further improves reward by up to 0.56 over the ungated variant and reaches 99.0%
+        of the full-budget performance using only one-tenth of the simulation budget.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Key numbers + contributions ===== -->
+  <section class="section alt" id="contributions">
+    <div class="container">
+      <h2 class="section-title">Highlights</h2>
+      <div class="stats">
+        <div class="stat"><span class="num">6.12</span><span class="lbl">best reward on Flat<br>(GLSO: 5.70)</span></div>
+        <div class="stat"><span class="num">~18&times;</span><span class="lbl">setup-inclusive speedup<br>over GLSO</span></div>
+        <div class="stat"><span class="num">~17&times;</span><span class="lbl">fewer LLM tokens per simulation<br>than pure LLM search</span></div>
+        <div class="stat"><span class="num">12</span><span class="lbl">DesignArena terrains,<br>17 LLM backbones</span></div>
+      </div>
+      <div class="cards" style="margin-top: 28px;">
+        <div class="card">
+          <h3>DesignAgent</h3>
+          <p>A model-agnostic agentic framework that separates strategic reasoning from low-level design
+          operations: the LLM forms <strong>testable hypotheses</strong> and picks typed search actions,
+          while grammar-aware tools build, repair, and evaluate the candidates.</p>
+        </div>
+        <div class="card">
+          <h3>DesignArena</h3>
+          <p>An extension of the RoboGrammar benchmark to <strong>twelve terrains</strong>, with controlled
+          evaluation under a shared grammar, MPC controller, and evaluation budget, so that only the
+          search method changes.</p>
+        </div>
+        <div class="card">
+          <h3>Efficient and portable</h3>
+          <p>Higher reward with lower setup and token cost, beating GLSO under the same evaluation budget
+          on Flat without offline data collection or pretraining, and transferring to molecular and
+          soft-robot design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Method ===== -->
+  <section class="section" id="method">
+    <div class="container">
+      <h2 class="section-title">From a Preset Loop to an Active Design Agent</h2>
+      <figure class="soft">
+        <img src="static/images/teaser.png" alt="DesignAgent versus prior design-search methods">
+        <figcaption>
+          <strong>(a)</strong> Prior methods run a preset propose&ndash;validate&ndash;simulate loop with
+          costly per-candidate search. <strong>(b)</strong> DesignAgent adaptively orchestrates the design
+          history, domain tools, simulation, and search.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2 class="section-title">The Search Loop</h2>
+      <figure>
+        <img src="static/images/pipeline.png" alt="The search loop of DesignAgent">
+        <figcaption>
+          The LLM policy summarizes the measured archive, proposes a hypothesis, and selects a typed
+          action: <strong>craft</strong> a new design, <strong>refine</strong> an elite locally, or
+          <strong>recombine</strong> two parents. Grammar-aware tools and the search harness turn the
+          decision into feasible candidates (with optional experience gating), the MPC simulator evaluates
+          them, and the outcomes update the archive. Every evaluated design carries the hypothesis and
+          action that produced it, giving an auditable search log.
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== DesignArena ===== -->
+  <section class="section" id="designarena">
+    <div class="container">
+      <h2 class="section-title">DesignArena: Twelve Terrains</h2>
+      <figure>
+        <img src="static/images/designarena.png" alt="The DesignArena terrain suite">
+        <figcaption>
+          Twelve terrains, each shown with a DesignAgent-designed robot: seven from RoboGrammar, Beams
+          from RoboMorph, and four new ones (Loose Gravel, Slippery Slope, Narrow Bridge, Boulder Field).
+        </figcaption>
+      </figure>
+
+      <p class="grid-lead">Best designs found by DesignAgent on each terrain.</p>
+      <div class="video-grid two">
+        <figure>
+          <video controls autoplay muted loop playsinline preload="metadata"
+                 poster="static/images/best_designs_1_first.jpg">
+            <source src="static/videos/best_designs_1.mp4" type="video/mp4">
+          </video>
+          <figcaption>Flat, Ridged, Gap, Stepped, Wall, Frozen Lake</figcaption>
+        </figure>
+        <figure>
+          <video controls autoplay muted loop playsinline preload="metadata"
+                 poster="static/images/best_designs_2_first.jpg">
+            <source src="static/videos/best_designs_2.mp4" type="video/mp4">
+          </video>
+          <figcaption>Hill, Beams, Loose Gravel, Slippery Slope, Narrow Bridge, Boulder Field</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Results ===== -->
+  <section class="section alt" id="results">
+    <div class="container">
+      <h2 class="section-title">Results</h2>
+
+      <h3 class="subhead">Method comparison on FlatTerrain (500-evaluation budget)</h3>
+      <div class="table-wrap">
+        <table class="results-table">
+          <thead><tr><th>Method</th><th>Policy</th><th>Reward &uarr;</th><th>Time &darr;</th><th>Tokens / sim &darr;</th></tr></thead>
+          <tbody>
+            <tr><td>Code agent</td><td>Codex</td><td>4.32</td><td>~2.5 h</td><td>293</td></tr>
+            <tr><td>RoboMorph</td><td>Gemma-4</td><td>4.73</td><td>~2.0 h</td><td>1,590</td></tr>
+            <tr><td>RoboGrammar</td><td>&ndash;</td><td>5.11</td><td>~2.3 h</td><td>0</td></tr>
+            <tr><td>GLSO</td><td>&ndash;</td><td>5.70</td><td>~36.1 h</td><td>0</td></tr>
+            <tr class="ours"><td>DesignAgent (ours)</td><td>Gemma-4</td><td>6.07</td><td>~2.0 h</td><td>93</td></tr>
+          </tbody>
+          <caption>RoboMorph and DesignAgent use the same Gemma-4-31B backbone. GLSO time includes its offline data
+          collection and VAE training.</caption>
+        </table>
+      </div>
+
+      <figure>
+        <img src="static/images/anytime.png" alt="Anytime performance on Flat, Gap and Stepped">
+        <figcaption>Anytime performance: best reward versus MPC evaluations on Flat, Gap, and Stepped. Across
+        the full twelve-terrain tournament with seventeen backbones, DesignAgent produces valid designs with
+        every backbone on every terrain; open-weight models achieve the best reward on Gap, Stepped, Beams,
+        and Loose Gravel, and no single backbone dominates the suite.</figcaption>
+      </figure>
+
+      <div class="two-col" style="margin-top: 32px;">
+        <div>
+          <h3 class="subhead">Experience gate (Flat, Gemma-4-31B)</h3>
+          <div class="table-wrap">
+            <table class="results-table">
+              <thead><tr><th>Evaluations</th><th>Ungated</th><th>Gated</th><th>&Delta;</th></tr></thead>
+              <tbody>
+                <tr><td>50</td><td>5.45</td><td>6.01</td><td>+0.56</td></tr>
+                <tr><td>500</td><td>5.69</td><td>6.07</td><td>+0.38</td></tr>
+              </tbody>
+              <caption>A terrain-conditioned value ensemble trained on completed runs filters low-value
+              candidates before simulation. After 50 evaluations the gated run reaches 99.0% of its
+              500-evaluation reward.</caption>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h3 class="subhead">Typed-action ablation (Flat, gate off)</h3>
+          <div class="table-wrap">
+            <table class="results-table">
+              <thead><tr><th>Variant</th><th>Best</th><th>&Delta;</th></tr></thead>
+              <tbody>
+                <tr class="ours"><td>Full action set</td><td>5.69</td><td>&ndash;</td></tr>
+                <tr><td>&minus; refine</td><td>4.29</td><td>&minus;1.40</td></tr>
+                <tr><td>&minus; recombine</td><td>5.14</td><td>&minus;0.55</td></tr>
+                <tr><td>craft only</td><td>4.00</td><td>&minus;1.69</td></tr>
+              </tbody>
+              <caption>All three actions contribute; local refinement matters most.</caption>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="subhead">Beyond robot morphology</h3>
+      <p class="abstract">
+        DesignAgent is defined over a generic design task and instantiated per domain by swapping only the
+        domain tools. On molecular optimization (PMO) it matches GB-GA on rediscovery and raises the
+        Celecoxib top-1 score from 0.45 to 0.50; on EvoGym soft-robot co-design it outperforms a
+        genetic-algorithm baseline (2.28 vs. 1.68).
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== Code ===== -->
+  <section class="section" id="code">
+    <div class="container narrow">
+      <h2 class="section-title">Code</h2>
+      <p class="abstract">
+        The <a href="https://github.com/ru-arcl/DesignAgent">GitHub repository</a> contains the agent
+        (<code>design_agent.py</code>), the RoboGrammar evaluator with a Singularity/Apptainer build, the
+        DesignArena terrains, the learned experience gate, and recorded runs. The headline Flat
+        results (Gemma-4-31B and Claude Opus 4.8) and the gate ablation can be re-run in an
+        <strong>offline replay mode</strong> that serves every LLM response from a shipped cache, so they
+        need no GPU, API key, or network &mdash; only CPU physics evaluation.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== BibTeX ===== -->
+  <section class="section alt" id="bibtex">
+    <div class="container narrow">
+      <h2 class="section-title">BibTeX</h2>
+      <pre class="bibtex"><code>@inproceedings{liu2027designagent,
+  title     = {{DesignAgent}: Efficient and Adaptive Search Framework for
+               Robot Morphology Design},
+  author    = {Liu, Litao and Yi, Pengfei and Yuan, Enze and Yuan, Zilin and
+               Du, Haoran and Myrie, Ishaan and Han, Yifan and Yu, Wenbo and
+               Ke, Xiyu and Yu, Jingjin},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027}
+}</code></pre>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>
+        Page template adapted from the
+        <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> academic project page.
+        Source available under
+        <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

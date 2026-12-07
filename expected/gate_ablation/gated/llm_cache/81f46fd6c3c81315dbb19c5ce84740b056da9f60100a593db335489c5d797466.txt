@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "Switching to a hexapod configuration with long limbs and pitch-joints will increase stability and ground contact, breaking the reward plateau of the quadruped designs.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 9, 16, 9, 16, 9, 16, 9, 16, 9, 16, 9, 16, 9, 16, 12, 8, 5]
+  }
+}
+```

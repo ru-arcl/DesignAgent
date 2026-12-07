@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "Increasing leg length via additional limb_link extensions on a rigid quadruped body will increase stride length and forward velocity on flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 16, 4, 18, 5, 4, 16, 4, 18, 5, 4, 16, 4, 18, 5, 4, 16, 4, 18, 5]
+  }
+}
+```

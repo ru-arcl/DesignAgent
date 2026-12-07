@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A compact, single-body quadruped with long legs and pitch-only joints will maximize stride length and minimize energy loss on flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 9, 16, 9, 16, 9, 16, 9, 16, 5]
+  }
+}
+```

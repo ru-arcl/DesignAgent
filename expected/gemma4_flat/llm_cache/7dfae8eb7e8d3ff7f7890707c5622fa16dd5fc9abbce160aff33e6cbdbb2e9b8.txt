@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A compact, single-body quadruped with simplified pitch-only joints will reduce parasitic motion and increase stability compared to the current multi-body extensions.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 16, 4, 16, 5, 4, 16, 4, 16, 5, 4, 16, 4, 16, 5, 4, 16, 4, 16, 5, 6]
+  }
+}
+```

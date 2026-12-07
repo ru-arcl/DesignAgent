@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A minimal, single-body quadruped with long legs and high-torque pitch joints will reduce parasitic mass and energy loss compared to multi-body designs.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 16, 9, 18, 9, 8, 16, 9, 18, 9, 8, 16, 9, 18, 9, 8, 16, 9, 18, 9, 8, 5]
+  }
+}
+```

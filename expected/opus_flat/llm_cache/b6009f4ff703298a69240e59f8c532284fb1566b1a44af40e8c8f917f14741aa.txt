@@ -1,0 +1,1 @@
+{"hypothesis":"A compact single-body quadruped with symmetric legs built via make_body_with_legs plus mirrored pitch-hinge limb links maximizes stride efficiency on flat terrain, avoiding the tail/swing-joint waste of current elites.","action":{"type":"craft","rule_sequence":[0,2,4,16,4,16,8,8,1,2,4,16,4,16,8,8,5,5]}}

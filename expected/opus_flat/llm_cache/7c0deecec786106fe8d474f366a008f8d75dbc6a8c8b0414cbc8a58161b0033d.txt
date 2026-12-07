@@ -1,0 +1,1 @@
+{"hypothesis":"Refining my best quadruped (elite 0) will discover better joint-axis/limb-length combinations for faster striding on flat terrain.","action":{"type":"refine","elite":0}}

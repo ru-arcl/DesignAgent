@@ -1,0 +1,4 @@
+```json
+{"hypothesis": "Increasing limb length by adding extra limb_link rules to the existing quadruped motif will increase stride length and forward velocity.",
+ "action": {"type": "craft", "rule_sequence": [0, 1, 2, 3, 4, 4, 5, 16, 18, 1, 2, 4, 4, 5, 16, 18, 11, 6, 13, 11, 9, 7, 8, 9, 9]}}
+```

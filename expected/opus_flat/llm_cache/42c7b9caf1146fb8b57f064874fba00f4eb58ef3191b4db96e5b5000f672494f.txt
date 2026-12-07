@@ -1,0 +1,1 @@
+{"hypothesis":"A rigid dual-segment body with regular (non-swing) pitch hinges and long triple-link legs will give higher stride frequency than swing-joint designs, breaking the 6.118 plateau.","action":{"type":"craft","rule_sequence":[0,1,2,4,4,10,15,1,2,4,4,10,15,6,7,7,5,8,8,8]}}

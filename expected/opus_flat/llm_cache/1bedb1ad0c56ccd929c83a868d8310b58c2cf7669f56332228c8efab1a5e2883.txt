@@ -1,0 +1,1 @@
+{"hypothesis":"A shorter rigid body with pitch-only knee hinges and long limb links (no swing joints) will enable higher-frequency striding than my swing-heavy elites, breaking the plateau.","action":{"type":"craft","rule_sequence":[0,1,2,4,4,10,14,7,10,14,5,8,8]}}

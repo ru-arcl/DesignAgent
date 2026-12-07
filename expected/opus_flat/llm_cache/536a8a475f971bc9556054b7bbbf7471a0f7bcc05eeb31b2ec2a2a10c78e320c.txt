@@ -1,0 +1,1 @@
+{"hypothesis":"A single rigid body segment with four symmetric long legs using pure pitch hinge joints (no tail, no extra body) maximizes stride efficiency on flat ground.","action":{"type":"craft","rule_sequence":[0,1,2,4,16,4,16,5,4,16,4,16,5,8,8,8,8]}}

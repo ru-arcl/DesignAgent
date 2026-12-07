@@ -1,0 +1,1 @@
+{"hypothesis":"A clean symmetric quadruped built with pitch hinge joints only (no swing joints) and long two-link legs will stride efficiently on flat terrain, breaking past 6.118.","action":{"type":"craft","rule_sequence":[0,1,2,4,4,10,14,8,10,14,8,5,5]}}

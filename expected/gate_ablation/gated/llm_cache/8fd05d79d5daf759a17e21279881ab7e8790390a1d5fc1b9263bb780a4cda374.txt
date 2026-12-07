@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A symmetric, single-body quadruped with long legs and pitch-only joints will reduce parasitic body oscillation and maximize stride efficiency on flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 16, 9, 18, 9, 8, 4, 16, 9, 18, 9, 8, 4, 16, 9, 18, 9, 8, 4, 16, 9, 18, 9, 8, 5]
+  }
+}
+```

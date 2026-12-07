@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A wide, stable tripod or hexapod base with high-torque pitch joints will overcome the current quadruped plateau by increasing static stability and ground contact.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 5, 4, 5, 2, 4, 5, 4, 5, 2, 4, 5, 4, 5, 16, 18, 6, 8, 11, 10, 8, 7]
+  }
+}
+```

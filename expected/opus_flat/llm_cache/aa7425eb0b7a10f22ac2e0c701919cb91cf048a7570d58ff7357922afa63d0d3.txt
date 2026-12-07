@@ -1,0 +1,1 @@
+{"hypothesis":"A single rigid short body with exactly 4 legs and pure pitch knee+hip joints (no tail, no extra body segments) minimizes wasted DOF and maximizes stride efficiency on flat terrain.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,5,4,10,4,10,5,5]}}

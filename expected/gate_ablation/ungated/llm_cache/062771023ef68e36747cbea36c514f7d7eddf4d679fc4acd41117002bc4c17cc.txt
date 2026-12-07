@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A compact, single-body quadruped with 3-segment legs (hip-knee-ankle) increases stride length and ground clearance, overcoming the plateau of 2-segment limbs.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 8, 4, 8, 5, 4, 8, 4, 8, 5, 4, 8, 4, 8, 5, 4, 8, 4, 8, 5]
+  }
+}
+```

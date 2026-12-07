@@ -1,0 +1,1 @@
+{"hypothesis":"A dual-segment body with legs on BOTH segments (hexapod-like) using pitch limb joints increases ground contact and propulsion, breaking the single-body plateau.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,14,1,2,4,10,14,6,5,5,5,5]}}

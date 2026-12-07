@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A compact, single-body quadruped with 2-segment legs (hip-knee) and pitch-only joints will reduce parasitic mass and increase stride frequency for flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 4, 5, 4, 4, 5, 4, 4, 5, 4, 4, 5]
+  }
+}
+```

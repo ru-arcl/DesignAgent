@@ -1,0 +1,1 @@
+{"hypothesis":"A compact quadruped with a short rigid two-segment body and four long pitch-hinge legs (no swing joints) will maximize stride speed on flat terrain, unlike prior swing-heavy designs.","action":{"type":"craft","rule_sequence":[0,1,2,4,4,10,14,5,8,2,4,4,10,14,5,8,6]}}

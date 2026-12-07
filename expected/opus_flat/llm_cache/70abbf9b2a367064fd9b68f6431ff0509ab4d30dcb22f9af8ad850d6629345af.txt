@@ -1,0 +1,1 @@
+{"hypothesis":"A compact single-segment quadruped with knee-jointed long legs using pitch (swing) joints at both hip and knee maximizes stride length and speed on flat terrain.","action":{"type":"craft","rule_sequence":[0,1,2,4,4,16,16,12,5,5]}}

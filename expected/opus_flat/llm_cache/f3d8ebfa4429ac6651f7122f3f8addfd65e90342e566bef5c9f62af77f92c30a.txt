@@ -1,0 +1,1 @@
+{"hypothesis":"A truly rigid single-body quadruped with four short pitch-hinge legs and NO body-joint articulation minimizes energy loss on flat ground, breaking the swing-body plateau.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,16,4,10,16,5,8,8,5,8,8]}}

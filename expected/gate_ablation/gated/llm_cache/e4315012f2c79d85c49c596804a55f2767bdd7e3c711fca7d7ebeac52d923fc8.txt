@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A minimal, single-body quadruped with long legs and pitch-only joints reduces parasitic mass and energy loss, maximizing forward velocity on flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 16, 9, 18, 9, 12, 4, 16, 9, 18, 9, 12, 4, 16, 9, 18, 9, 12, 4, 16, 9, 18, 9, 12, 8, 5]
+  }
+}
+```

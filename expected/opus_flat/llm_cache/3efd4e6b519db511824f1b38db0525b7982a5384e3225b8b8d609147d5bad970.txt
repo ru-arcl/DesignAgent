@@ -1,0 +1,1 @@
+{"hypothesis":"A cleaner symmetric quadruped with pitch-only knee/hip joints and longer limb links raises reward vs current elite; test fresh topology emphasizing legged body plus double limb-link segments.","action":{"type":"craft","rule_sequence":[0,1,2,3,4,4,12,16,18,1,6,4,4,16,18,5,5,8,8,9,8]}}

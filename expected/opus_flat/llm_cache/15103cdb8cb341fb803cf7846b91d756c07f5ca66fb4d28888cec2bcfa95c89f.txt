@@ -1,0 +1,1 @@
+{"hypothesis":"A symmetric quadruped with two leg-bearing body segments and pure pitch-hinge (obtuse-lift) knee joints will maximize stride and beat swing-joint designs stuck at 6.04.","action":{"type":"craft","rule_sequence":[0,1,2,4,18,4,18,5,2,4,18,4,18,5,6]}}

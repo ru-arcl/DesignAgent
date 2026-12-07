@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A wide, stable tripod or hexapod layout with asymmetric limb lengths may break the local optima of the current quadruped designs by increasing ground contact stability.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 1, 2, 4, 4, 5, 1, 2, 4, 4, 5, 1, 2, 4, 4, 5, 16, 18, 6, 8, 11, 10, 8, 7, 18, 12, 16, 8]
+  }
+}
+```

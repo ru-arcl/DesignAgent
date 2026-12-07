@@ -1,0 +1,1 @@
+{"hypothesis":"A pure quadruped with pitch-only (hinge) joints and NO swing joints, using two symmetric leg pairs on a short rigid body, should reduce wasted lateral motion for faster striding.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,8,2,4,10,4,10,5,8]}}

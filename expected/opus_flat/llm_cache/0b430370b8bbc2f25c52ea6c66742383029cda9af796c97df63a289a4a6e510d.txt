@@ -1,0 +1,1 @@
+{"hypothesis":"A single compact body with four symmetric legs using regular pitch hinge joints (not swing) and long dual-link legs will improve high-frequency striding versus the swing-joint plateau.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,8,8,2,4,10,4,10,5,8,8]}}

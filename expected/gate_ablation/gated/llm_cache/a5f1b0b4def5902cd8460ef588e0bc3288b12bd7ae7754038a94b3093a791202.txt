@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A compact, single-body quadruped with long legs and high-frequency swing joints will minimize energy loss and maximize stride length on flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 16, 9, 18, 9, 12, 12, 12, 12, 8, 5]
+  }
+}
+```

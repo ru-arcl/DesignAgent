@@ -1,0 +1,1 @@
+{"hypothesis":"A clean symmetric quadruped built with make_body_with_legs and pure pitch (swing) hinge joints on long legs will outperform the tangled tail-based topology dominating my elites.","action":{"type":"craft","rule_sequence":[0,1,2,4,4,12,16,2,4,4,12,16,5,8,8,8]}}

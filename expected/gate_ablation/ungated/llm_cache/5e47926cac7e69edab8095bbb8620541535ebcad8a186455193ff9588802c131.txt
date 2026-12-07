@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A compact, single-body quadruped with long, 2-segment pitch-axis legs minimizes energy loss and maximizes stride length for flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 4, 5, 4, 4, 5, 4, 4, 5, 4, 4, 5]
+  }
+}
+```

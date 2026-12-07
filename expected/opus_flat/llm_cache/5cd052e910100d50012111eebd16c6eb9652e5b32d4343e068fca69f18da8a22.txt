@@ -1,0 +1,1 @@
+{"hypothesis":"A minimal short-body quadruped using only pitch (swing) joints throughout, avoiding lift/obtuse joints that add lateral wobble, will improve flat-terrain speed.","action":{"type":"craft","rule_sequence":[0,1,2,4,16,12,7,16,12,5,4,16,12,5,8,9,8]}}

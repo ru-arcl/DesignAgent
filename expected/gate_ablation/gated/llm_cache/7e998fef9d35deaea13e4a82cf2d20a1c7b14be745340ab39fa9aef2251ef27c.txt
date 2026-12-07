@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A compact, single-body quadruped with high-leverage long legs and simplified joint chains will reduce parasitic mass and increase stride frequency over multi-body designs.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 16, 9, 18, 9, 12, 4, 16, 9, 18, 9, 12, 4, 16, 9, 18, 9, 12, 4, 16, 9, 18, 9, 12, 8, 5]
+  }
+}
+```

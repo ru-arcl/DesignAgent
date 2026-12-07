@@ -1,0 +1,1 @@
+{"hypothesis":"A hexapod-style body with three body segments each bearing legs and pure pitch joints gives more ground contact and thrust, breaking the quadruped plateau.","action":{"type":"craft","rule_sequence":[0,1,2,1,2,1,2,3,4,16,12,7,4,16,12,7,4,16,12,7,5,5,5]}}

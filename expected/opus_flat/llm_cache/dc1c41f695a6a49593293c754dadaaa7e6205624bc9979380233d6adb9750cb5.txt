@@ -1,0 +1,1 @@
+{"hypothesis":"Adding an explicit limb link (rule 4) to extend leg length before the joint should increase stride length, boosting speed on flat terrain per the vision hint.","action":{"type":"craft","rule_sequence":[0,1,2,3,4,4,12,16,1,6,18,12,7,12,5,8,8,2,18,8,5]}}

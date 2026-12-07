@@ -1,0 +1,1 @@
+{"hypothesis":"A clean 4-legged body with pure pitch hinge joints and long dual-link legs (no tail, no swing joints) will outperform the swing-heavy elites on flat terrain.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,2,4,10,4,10,5,8,8,8,8]}}

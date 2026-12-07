@@ -1,0 +1,1 @@
+{"hypothesis":"A rigid single-body quadruped with all pitch-only (non-swing) knee joints and long straight limb links maximizes stride efficiency on flat terrain, breaking the swing-joint plateau.","action":{"type":"craft","rule_sequence":[0,1,2,4,4,10,15,7,11,7,5,8,8]}}

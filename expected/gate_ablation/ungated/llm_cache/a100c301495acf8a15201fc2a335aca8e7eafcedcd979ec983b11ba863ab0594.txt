@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A hexapod configuration with three pairs of long, slender pitch-jointed legs will provide superior stability and stride frequency over the current quadruped designs.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 5, 4, 5, 2, 4, 5, 4, 5, 2, 4, 5, 4, 5, 16, 18, 6, 8, 11, 10, 8, 7]
+  }
+}
+```

@@ -1,0 +1,1 @@
+{"hypothesis":"A compact quadruped using ONLY pitch (regular) hinge joints and multi-link long legs, avoiding swing joints entirely, will stride faster than swing-heavy elites stuck at 6.118.","action":{"type":"craft","rule_sequence":[0,1,2,4,4,10,14,8,8,10,14,8,8,5]}}

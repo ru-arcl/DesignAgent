@@ -1,0 +1,1 @@
+{"hypothesis":"A clean symmetric quadruped with two long dual-link legs per body segment using only regular pitch hinge joints (no swing/lift) will beat the swing-heavy 6.118 plateau on flat terrain.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,8,1,2,4,10,4,10,5,8,6]}}

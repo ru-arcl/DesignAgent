@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A compact, single-segment body with four long legs (2 links each) and pitch-axis joints will maximize stride efficiency and stability on flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 4, 5, 4, 4, 5, 4, 4, 5, 4, 4, 5]
+  }
+}
+```

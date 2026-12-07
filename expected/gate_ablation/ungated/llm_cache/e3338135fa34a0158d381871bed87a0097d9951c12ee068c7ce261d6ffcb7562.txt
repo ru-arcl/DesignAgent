@@ -1,0 +1,4 @@
+```json
+{"hypothesis": "Increasing leg length by adding more limb links to the quadruped structure will increase stride length and forward velocity on flat terrain.",
+ "action": {"type": "craft", "rule_sequence": [0, 2, 4, 16, 8, 11, 8, 5, 4, 16, 8, 11, 8, 5, 4, 16, 8, 11, 8, 5, 4, 16, 8, 11, 8, 5, 7]}}
+```

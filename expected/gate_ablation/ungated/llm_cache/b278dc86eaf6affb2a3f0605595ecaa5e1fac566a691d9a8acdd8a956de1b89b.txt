@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "A quadruped with a shorter, more compact body and symmetrical long legs will improve stability and speed on flat terrain.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 4, 5, 4, 4, 5, 4, 4, 5, 4, 4, 5]
+  }
+}
+```

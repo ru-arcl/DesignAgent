@@ -1,0 +1,1 @@
+{"hypothesis":"A compact single-segment quadruped with all four legs on one body module and pure pitch-hinge (make_pitch) joints will maximize stride efficiency, unlike prior swing/lift-joint designs.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,11,4,10,4,10,5,11,5]}}

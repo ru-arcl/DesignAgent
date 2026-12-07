@@ -1,0 +1,9 @@
+```json
+{
+  "hypothesis": "Increasing stability via a hexapod configuration with long legs and pitch-joints will overcome the current reward plateau by providing better balance during high-speed striding.",
+  "action": {
+    "type": "craft",
+    "rule_sequence": [0, 2, 4, 16, 18, 9, 12, 4, 16, 18, 9, 12, 4, 16, 18, 9, 12, 8, 5, 1, 2, 4, 16, 18, 9, 12, 4, 16, 18, 9, 12, 4, 16, 18, 9, 12, 8, 5]
+  }
+}
+```

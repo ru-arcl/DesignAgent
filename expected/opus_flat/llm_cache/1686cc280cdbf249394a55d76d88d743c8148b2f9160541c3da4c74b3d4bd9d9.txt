@@ -1,0 +1,3 @@
+Looking at my elites, they all use swing joints heavily. The terrain hint emphasizes PITCH-axis hinge joints for efficient striding. Let me try a fundamentally different joint strategy.
+
+{"hypothesis":"Replacing swing joints with pitch/hinge (roll?) limb joints and building a clean quadruped with two-link legs will enable efficient high-frequency striding per the terrain hint.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,14,4,10,5,5,5,8,9,8,8]}}

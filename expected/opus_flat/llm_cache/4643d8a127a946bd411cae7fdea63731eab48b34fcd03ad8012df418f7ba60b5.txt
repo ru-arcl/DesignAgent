@@ -1,0 +1,1 @@
+{"hypothesis":"A short rigid body with pitch-only (hinge) joints and long two-segment legs per hip, avoiding swing/lift joints, will boost striding speed on flat terrain.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,1,6,2,4,10,4,10,5,8,8,8]}}

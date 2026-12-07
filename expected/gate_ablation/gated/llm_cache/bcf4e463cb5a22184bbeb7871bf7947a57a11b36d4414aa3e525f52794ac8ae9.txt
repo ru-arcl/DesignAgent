@@ -1,0 +1,4 @@
+```json
+{"hypothesis": "Increasing limb length and simplifying to a rigid body with four long, pitch-jointed legs will maximize stride length and stability on flat terrain.",
+ "action": {"type": "craft", "rule_sequence": [0, 2, 9, 16, 9, 16, 9, 16, 9, 16, 5]}}
+```

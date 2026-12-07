@@ -1,0 +1,4 @@
+```json
+{"hypothesis": "A quadruped with a single rigid body and four identical long-legged limbs using pitch joints will maximize stride efficiency and stability on flat terrain.",
+ "action": {"type": "craft", "rule_sequence": [0, 2, 16, 9, 18, 9, 6, 16, 9, 18, 9, 6, 16, 9, 18, 9, 6, 16, 9, 18, 9, 6]}}
+```

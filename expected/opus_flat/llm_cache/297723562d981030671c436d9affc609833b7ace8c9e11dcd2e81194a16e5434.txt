@@ -1,0 +1,1 @@
+{"hypothesis":"Long limb links with pitch hinge joints maximize stride length; refining my best design should optimize joint parameters for high-frequency striding on flat terrain.","action":{"type":"refine","elite":0}}

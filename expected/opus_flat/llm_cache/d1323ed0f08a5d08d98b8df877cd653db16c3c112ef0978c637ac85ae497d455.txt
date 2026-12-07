@@ -1,0 +1,1 @@
+{"hypothesis":"A clean symmetric quadruped built from ONE legged body segment with long two-link legs using pitch (hinge) knee joints will beat the tail-carrying designs by focusing mass on striding legs.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,4,10,4,10,5]}}

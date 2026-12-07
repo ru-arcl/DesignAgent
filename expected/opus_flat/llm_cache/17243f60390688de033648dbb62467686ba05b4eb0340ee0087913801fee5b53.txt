@@ -1,0 +1,1 @@
+{"hypothesis":"A longer segmented body with more leg pairs (hexapod-like) using pitch hinge joints may increase ground contact and propulsion, breaking the plateau of the two-segment quadruped.","action":{"type":"craft","rule_sequence":[0,1,2,1,2,1,2,3,4,10,7,12,7,5,8,8]}}

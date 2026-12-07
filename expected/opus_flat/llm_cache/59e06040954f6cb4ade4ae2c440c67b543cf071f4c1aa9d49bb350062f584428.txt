@@ -1,0 +1,1 @@
+{"hypothesis":"A minimal rigid single-body quadruped with all pitch-hinge joints (make_limb_joint) and long two-link legs will strike faster than swing-heavy elites, boosting speed on flat terrain.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,11,5,11,5,8,8,8]}}

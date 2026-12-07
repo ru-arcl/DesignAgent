@@ -1,0 +1,1 @@
+{"hypothesis":"A fully rigid short body with pitch-hinge quadruped legs (no swing joints) will strike harder and stride faster, unlike my swing-joint-heavy elites stuck at 6.1.","action":{"type":"craft","rule_sequence":[0,1,2,4,10,4,10,5,8,2,4,10,4,10,5,8]}}

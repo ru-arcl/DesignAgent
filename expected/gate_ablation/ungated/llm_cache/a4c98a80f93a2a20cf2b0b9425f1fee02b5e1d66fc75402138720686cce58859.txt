@@ -1,0 +1,4 @@
+```json
+{"hypothesis": "Increasing the number of limb links (rule 4) per leg will increase stride length and speed on flat terrain, building on the current best quadruped.",
+ "action": {"type": "craft", "rule_sequence": [0, 1, 2, 4, 4, 5, 1, 2, 4, 4, 5, 16, 18, 6, 8, 11, 10, 8, 7, 18, 12, 14, 9, 8]}}
+```

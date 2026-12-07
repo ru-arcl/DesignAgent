@@ -1,0 +1,4 @@
+```json
+{"hypothesis": "Increasing the number of long limb links (rule 9) per leg will increase stride length and speed on flat terrain.",
+ "action": {"type": "craft", "rule_sequence": [0, 2, 4, 9, 16, 9, 18, 4, 9, 16, 9, 18, 4, 9, 16, 9, 18, 4, 9, 16, 9, 18, 5]}}
+```

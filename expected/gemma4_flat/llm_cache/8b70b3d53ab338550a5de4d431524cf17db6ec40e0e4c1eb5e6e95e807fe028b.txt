@@ -1,0 +1,4 @@
+```json
+{"hypothesis": "A minimalist single-body quadruped with extended limb links and simplified pitch joints will reduce mass and increase stride length for higher speed.",
+ "action": {"type": "craft", "rule_sequence": [0, 2, 4, 16, 4, 16, 5, 4, 16, 4, 16, 5, 4, 16, 4, 16, 5, 4, 16, 4, 16, 5, 6]}}
+```
