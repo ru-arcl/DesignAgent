@@ -62,7 +62,7 @@ image** (~650 MB, built from the definition file included here). Both are covere
 ├── terrains/                     the 5 new DesignArena terrains
 │   ├── db_terrains.py            BeamsTask, LooseGravelTask, SlipperySlopeTask, BalanceBeamTask, BoulderFieldTask
 │   ├── render_terrain_gallery.py renders the 12-terrain figure
-│   └── README.md                 the 12-terrain table (7 from RoboGrammar + 5 new)
+│   └── README.md                 the 12-terrain table (7 from RoboGrammar's code + 5 new)
 │
 ├── RoboGrammar/                  the physics/grammar backend (MIT, upstream, lightly extended)
 │   ├── robogrammar.def           Singularity/Apptainer definition -> builds the evaluator image
@@ -433,7 +433,7 @@ DesignArena has 12 terrains. **Seven** are RoboGrammar's own and live in the con
 `/app/examples/design_search/tasks.py`: `FlatTerrainTask`, `RidgedTerrainTask`, `WallTerrainTask`,
 `FrozenLakeTask`, `GapTerrainTask`, `SteppedTerrainTask`, `HillTerrainTask`. (That same file is
 included here at `RoboGrammar/examples/design_search/tasks.py`, which is what the image is built
-from.)
+from.) Six of them appear in the RoboGrammar paper, and Hill is only in its released code.
 
 **Five** are new and live in `terrains/db_terrains.py`: `BeamsTask` (a Bullet port of RoboMorph's
 overhead-beam terrain), `LooseGravelTask`, `SlipperySlopeTask`, `BalanceBeamTask`, `BoulderFieldTask`.

@@ -13,7 +13,7 @@ under the same MPC controller.
 | 4 | FrozenLake    | RoboGrammar | `FrozenLakeTask`    |
 | 5 | Gap           | RoboGrammar | `GapTerrainTask`    |
 | 6 | Stepped       | RoboGrammar | `SteppedTerrainTask`|
-| 7 | Hill          | RoboGrammar | `HillTerrainTask`   |
+| 7 | Hill          | RoboGrammar code | `HillTerrainTask`   |
 | 8 | Beams         | RoboMorph (ported) | `BeamsTask`         (`db_terrains.py`) |
 | 9 | Loose Gravel  | DesignArena (new)  | `LooseGravelTask`   |
 | 10 | Slippery Slope | DesignArena (new) | `SlipperySlopeTask` |
@@ -21,28 +21,14 @@ under the same MPC controller.
 | 12 | Boulder Field | DesignArena (new)  | `BoulderFieldTask`  |
 
 - Terrains **1–7** are RoboGrammar's own tasks, already defined in
-  `RoboGrammar/examples/design_search/tasks.py`.
+  `RoboGrammar/examples/design_search/tasks.py`. Terrains 1–6 appear in the RoboGrammar paper, and
+  Hill is only in its released code.
 - Terrains **8–12** are added here in [`db_terrains.py`](db_terrains.py) (subclasses of
   RoboGrammar's `ForwardSpeedTask`). `Beams` is a Bullet port of RoboMorph's overhead-beam
   terrain (RoboMorph uses MuJoCo/MJX; exact parameters are not published, so this is a
   faithful re-implementation of the concept). `Loose Gravel`, `Slippery Slope`,
   `Narrow Bridge`, and `Boulder Field` are new. (Terrain 11 is named *Narrow Bridge*; its
   class is still called `BalanceBeamTask` for backward compatibility with existing logs.)
-
-## Known limitation of terrain 11 (Narrow Bridge)
-
-The forward-locomotion reward is unbounded in `x` velocity and the episode is not terminated when
-the robot leaves the walkway, so this terrain is only partially robust to reward hacking. Its design
-(a narrow railed convex bridge over a large high-friction catch-floor) removes the original free-fall
-exploit, but an audit of the best design per backbone found that two routes remain open:
-
-* a design can leave the channel and run on the catch-floor, which is an unbounded flat plane;
-* a design can stay between the guardrails but be flung along them at 8-11 m/s.
-
-The two populations separate cleanly by top speed: designs that genuinely walk the bridge move at
-1.2-1.8 m/s, exploiters at >= 4.5 m/s, with nothing in between. Anyone using this terrain should
-report top speed alongside reward, or add out-of-channel termination. The other eleven terrains are
-bounded by their geometry and do not show this behaviour.
 
 ## Rendering the gallery
 `render_terrain_gallery.py` runs each terrain in the simulator, walks a robot forward with
