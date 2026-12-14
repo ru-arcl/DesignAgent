@@ -1,0 +1,45 @@
+# =============================================================================
+#  HOST-SIDE Python environment  (the LLM server + the analysis/plotting scripts)
+# =============================================================================
+# This file is for the environment that SERVES the language model and runs the
+# helper scripts. It is NOT the environment that runs the physics evaluator --
+# that one lives inside the container and is pinned by
+# RoboGrammar/requirements.benchmark.txt (Python 3.8, numpy 1.23.3, scipy 1.9.1).
+# See "The two-Python split" in README.md.
+#
+#   python3.10 -m venv .venv-llm && . .venv-llm/bin/activate
+#   pip install -U pip
+#   pip install -r requirements.txt
+#
+# Reference environment these versions were measured on:
+#   Python 3.10.19, CUDA 13.0 runtime wheels, NVIDIA driver 580.126.20 (open),
+#   4x RTX PRO 6000 Blackwell (96 GB each). Only ONE GPU is needed.
+
+# --- required to SERVE an open-weights backbone (Reproduction R2 / R4) --------
+# vLLM >= 0.24 is MANDATORY. Earlier releases do not know the 2026 model
+# architectures (gemma-4, qwen3.5-moe, gpt-oss, ...) and abort at load time with
+# "Model architecture ... is not supported". 0.24.0 is the version we used.
+vllm==0.24.0
+
+# vLLM pins its own torch build; these are the versions it resolved to for us.
+# Do NOT install torch separately before vllm -- let pip resolve it.
+#   torch==2.11.0+cu130
+#   transformers==5.13.0
+#   numpy==2.2.6
+
+# --- required only to DOWNLOAD weights from HuggingFace ----------------------
+huggingface_hub>=0.27
+
+# --- optional: re-train the experience-gate value model (valuefn/) ------------
+# The trained model is shipped (valuefn/valuefn_np.npz), so this is only needed
+# if you want to reproduce the training itself.
+#   torch>=2.1
+#   scipy>=1.10
+#   numpy>=1.23
+
+# --- NOT needed --------------------------------------------------------------
+# The agent itself (design_agent.py / llm_optimizer.py) runs INSIDE the container
+# and needs nothing beyond the standard library (argparse, json, hashlib, urllib,
+# ...) plus numpy + pyrobotdesign, both of which the container already provides.
+# expected/verify.py, expected/champion_budget_check.py and expected/gate_ab_curve.py
+# are standard-library only and run with any Python >= 3.6 on the host.
