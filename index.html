@@ -145,15 +145,14 @@
         </div>
         <div class="card">
           <h3>DesignArena</h3>
-          <p>An extension of the RoboGrammar benchmark to <strong>twelve terrains</strong>, with controlled
-          evaluation under a shared grammar, MPC controller, and evaluation budget, so that only the
-          search method changes.</p>
+          <p>A <strong>twelve-terrain</strong> locomotion-design benchmark, eight terrains reused from prior
+          robot-design work plus four new ones, with controlled evaluation under a shared grammar, MPC
+          controller, and evaluation budget, so that only the search method changes.</p>
         </div>
         <div class="card">
           <h3>Efficient and portable</h3>
-          <p>Higher reward with lower setup and token cost, beating GLSO under the same evaluation budget
-          on Flat without offline data collection or pretraining, and transferring to molecular and
-          soft-robot design.</p>
+          <p>Matches or exceeds strong baselines at a fraction of their setup time and token usage, without
+          offline data collection or pretraining, and transfers to molecular and soft-robot design.</p>
         </div>
       </div>
     </div>
@@ -239,23 +238,24 @@
             <tr><td>GLSO</td><td>&ndash;</td><td>5.70</td><td>~36.1 h</td><td>0</td></tr>
             <tr class="ours"><td>DesignAgent (ours)</td><td>Gemma-4</td><td>6.07</td><td>~2.0 h</td><td>93</td></tr>
           </tbody>
-          <caption>The RoboMorph-style loop and DesignAgent use the same Gemma-4-31B backbone. GLSO time includes
-          its offline setup. DesignAgent runs without the gate here and uses 10 local-search rounds of 8 neighbors;
-          with the default settings it reaches 5.69.</caption>
+          <caption>All runs use seed 0. The RoboMorph-style loop and DesignAgent use the same Gemma-4-31B backbone, and GLSO time
+          includes its offline setup. DesignAgent runs without the gate here and uses 10 local-search rounds of
+          8 neighbors instead of the default 5 rounds of 6. With the default settings it reaches 5.69, on par
+          with GLSO.</caption>
         </table>
       </div>
 
       <figure>
         <img src="static/images/anytime.png" alt="Anytime performance on Flat, Gap and Stepped">
-        <figcaption>Anytime performance: best reward versus MPC evaluations on Flat, Gap, and Stepped. Across
+        <figcaption>Representative anytime curves: best reward versus MPC evaluations on Flat, Gap, and Stepped. Across
         the full twelve-terrain tournament with seventeen backbones, DesignAgent produces valid designs with
-        every backbone on every terrain; open-weight models achieve the best reward on Gap, Stepped, Beams,
+        every backbone on every terrain. Open-weight models achieve the best reward on Gap, Stepped, Beams,
         and Loose Gravel, and no single backbone dominates the suite.</figcaption>
       </figure>
 
       <div class="two-col" style="margin-top: 32px;">
         <div>
-          <h3 class="subhead">Experience gate (Flat, Gemma-4-31B)</h3>
+          <h3 class="subhead">Experience gate (Flat, Gemma-4-31B, seed 0)</h3>
           <div class="table-wrap">
             <table class="results-table">
               <thead><tr><th>Evaluations</th><th>Ungated</th><th>Gated</th><th>&Delta;</th></tr></thead>
@@ -263,12 +263,13 @@
                 <tr><td>50</td><td>5.45</td><td>6.01</td><td>+0.56</td></tr>
               </tbody>
               <caption>A terrain-conditioned value ensemble trained on completed runs filters low-value
-              candidates before simulation.</caption>
+              candidates before simulation. After 50 evaluations the gated run reaches 99.0% of the
+              full-budget reward of 6.07.</caption>
             </table>
           </div>
         </div>
         <div>
-          <h3 class="subhead">Typed-action ablation (Flat, gate off)</h3>
+          <h3 class="subhead">Ablations (Flat, Gemma-4-31B, seed 0, gate off)</h3>
           <div class="table-wrap">
             <table class="results-table">
               <thead><tr><th>Variant</th><th>Best</th><th>&Delta;</th></tr></thead>
@@ -277,8 +278,13 @@
                 <tr><td>&minus; refine</td><td>4.29</td><td>&minus;1.40</td></tr>
                 <tr><td>&minus; recombine</td><td>5.14</td><td>&minus;0.55</td></tr>
                 <tr><td>craft only</td><td>4.00</td><td>&minus;1.69</td></tr>
+                <tr class="sep"><td>Fixed cycle</td><td>5.09</td><td>&minus;0.60</td></tr>
+                <tr><td>Stagnation</td><td>5.06</td><td>&minus;0.62</td></tr>
+                <tr><td>Random</td><td>5.47</td><td>&minus;0.22</td></tr>
               </tbody>
-              <caption>All three actions contribute; local refinement matters most.</caption>
+              <caption>Best reward with 500 evaluations. Removing an action also disables the matching
+              part of the local search. Local refinement is the most critical component, and recombination
+              contributes. The bottom rows replace the LLM with non-LLM controllers that use the same tools.</caption>
             </table>
           </div>
         </div>
