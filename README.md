@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://ru-arcl.github.io/DesignAgent/"><img src="https://img.shields.io/badge/Project-Page-1e3a8a"></a>
-  <img src="https://img.shields.io/badge/Paper-Coming%20Soon-6b7280">
+  <a href="https://arxiv.org/abs/2612.25718"><img src="https://img.shields.io/badge/arXiv-2612.25718-b31b1b"></a>
   <img src="https://img.shields.io/badge/Venue-AAAI%202027-f97316">
 </p>
 
