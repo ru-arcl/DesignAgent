@@ -65,7 +65,7 @@ ctx = L.load_robogrammar_dependencies(Path('/app'))
 t = ctx['tasks']
 names = ['FlatTerrainTask','RidgedTerrainTask','WallTerrainTask','FrozenLakeTask',
          'GapTerrainTask','SteppedTerrainTask','HillTerrainTask',
-         'BeamsTask','LooseGravelTask','SlipperySlopeTask','BalanceBeamTask','BoulderFieldTask']
+         'BeamsTask','LooseGravelTask','SlipperySlopeTask','NarrowBridgeTask','BoulderFieldTask']
 miss = [n for n in names if not hasattr(t, n)]
 print('TERRAINS_FOUND', len(names) - len(miss), '/', len(names))
 print('MISSING', miss)

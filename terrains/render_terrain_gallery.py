@@ -39,10 +39,10 @@ TASKS = [
     ("Flat", tasks.FlatTerrainTask), ("Ridged", tasks.RidgedTerrainTask), ("Wall", tasks.WallTerrainTask),
     ("FrozenLake", tasks.FrozenLakeTask), ("Gap", tasks.GapTerrainTask), ("Stepped", tasks.SteppedTerrainTask),
     ("Hill", tasks.HillTerrainTask), ("Beams", db_terrains.BeamsTask), ("LooseGravel", db_terrains.LooseGravelTask),
-    ("SlipperySlope", db_terrains.SlipperySlopeTask), ("BalanceBeam", db_terrains.BalanceBeamTask),
+    ("SlipperySlope", db_terrains.SlipperySlopeTask), ("NarrowBridge", db_terrains.NarrowBridgeTask),
     ("BoulderField", db_terrains.BoulderFieldTask),
 ]
-WALK = {"BalanceBeam": 190, "SlipperySlope": 360, "Beams": 430}   # fewer steps where the robot may fall/leave frame
+WALK = {"NarrowBridge": 190, "SlipperySlope": 360, "Beams": 430}   # fewer steps where the robot may fall/leave frame
 DEF_WALK = 560
 CAM = {"BoulderField": (math.pi, -math.pi/6, 2.4)}   # steeper look-down so front boulders don't hide the robot
 CAM_DEF = (math.pi, -math.pi/9, 2.0)

@@ -17,7 +17,7 @@ under the same MPC controller.
 | 8 | Beams         | RoboMorph (ported) | `BeamsTask`         (`db_terrains.py`) |
 | 9 | Loose Gravel  | DesignArena (new)  | `LooseGravelTask`   |
 | 10 | Slippery Slope | DesignArena (new) | `SlipperySlopeTask` |
-| 11 | Narrow Bridge | DesignArena (new)  | `BalanceBeamTask`   |
+| 11 | Narrow Bridge | DesignArena (new)  | `NarrowBridgeTask`   |
 | 12 | Boulder Field | DesignArena (new)  | `BoulderFieldTask`  |
 
 - Terrains **1–7** are RoboGrammar's own tasks, already defined in
@@ -27,8 +27,7 @@ under the same MPC controller.
   RoboGrammar's `ForwardSpeedTask`). `Beams` is a Bullet port of RoboMorph's overhead-beam
   terrain (RoboMorph uses MuJoCo/MJX; exact parameters are not published, so this is a
   faithful re-implementation of the concept). `Loose Gravel`, `Slippery Slope`,
-  `Narrow Bridge`, and `Boulder Field` are new. (Terrain 11 is named *Narrow Bridge*; its
-  class is still called `BalanceBeamTask` for backward compatibility with existing logs.)
+  `Narrow Bridge`, and `Boulder Field` are new.
 
 ## Rendering the gallery
 `render_terrain_gallery.py` runs each terrain in the simulator, walks a robot forward with

@@ -60,7 +60,7 @@ image** (~650 MB, built from the definition file included here). Both are covere
 │   └── sitecustomize.py
 │
 ├── terrains/                     the 5 new DesignArena terrains
-│   ├── db_terrains.py            BeamsTask, LooseGravelTask, SlipperySlopeTask, BalanceBeamTask, BoulderFieldTask
+│   ├── db_terrains.py            BeamsTask, LooseGravelTask, SlipperySlopeTask, NarrowBridgeTask, BoulderFieldTask
 │   ├── render_terrain_gallery.py renders the 12-terrain figure
 │   └── README.md                 the 12-terrain table (7 from RoboGrammar's code + 5 new)
 │
@@ -436,7 +436,7 @@ included here at `RoboGrammar/examples/design_search/tasks.py`, which is what th
 from.) Six of them appear in the RoboGrammar paper, and Hill is only in its released code.
 
 **Five** are new and live in `terrains/db_terrains.py`: `BeamsTask` (a Bullet port of RoboMorph's
-overhead-beam terrain), `LooseGravelTask`, `SlipperySlopeTask`, `BalanceBeamTask`, `BoulderFieldTask`.
+overhead-beam terrain), `LooseGravelTask`, `SlipperySlopeTask`, `NarrowBridgeTask`, `BoulderFieldTask`.
 Each subclasses RoboGrammar's `ForwardSpeedTask` and only overrides `add_terrain(sim)`, so the robot,
 the controller and the reward are untouched.
 
@@ -449,14 +449,14 @@ import tasks                      # RoboGrammar's own task module, from the cont
 sys.path.insert(0, <DESIGNBENCH_ROOT>/terrains)
 import db_terrains
 for name in ("BeamsTask", "LooseGravelTask", "SlipperySlopeTask",
-             "BalanceBeamTask", "BoulderFieldTask"):
+             "NarrowBridgeTask", "BoulderFieldTask"):
     cls = getattr(db_terrains, name, None)
     if cls is not None and not hasattr(tasks, name):
         setattr(tasks, name, cls)      # additive: never shadows a RoboGrammar terrain
 ```
 
 Everything downstream resolves a task with `getattr(tasks, task_name)`, so after this the new
-terrains are indistinguishable from the built-in ones and `--task BalanceBeamTask` just works. The
+terrains are indistinguishable from the built-in ones and `--task NarrowBridgeTask` just works. The
 whole block is wrapped in `try/except`: if `db_terrains` fails to load, the seven original terrains
 still work. `DESIGNBENCH_ROOT` is exported by `run.sh`; the mount is why `smoke_test.sh`
 step 3 prints `TERRAINS_FOUND 12 / 12`.

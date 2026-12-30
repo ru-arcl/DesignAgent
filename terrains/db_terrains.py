@@ -1,6 +1,6 @@
 """DesignBench extra terrains as runnable ForwardSpeedTask subclasses (Bullet).
-Beams (RoboMorph-style), Loose Gravel, Slippery Slope, Narrow Bridge (class name
-BalanceBeamTask, kept for log compatibility), Boulder Field."""
+Beams (RoboMorph-style), Loose Gravel, Slippery Slope, Narrow Bridge,
+Boulder Field."""
 import math
 import numpy as np
 import pyrobotdesign as rd
@@ -55,7 +55,7 @@ class SlipperySlopeTask(ForwardSpeedTask):
         sim.add_prop(self.floor, [0.0, -1.0, 0.0], rd.Quaterniond(math.cos(th / 2), 0.0, 0.0, math.sin(th / 2)))
 
 
-class BalanceBeamTask(ForwardSpeedTask):
+class NarrowBridgeTask(ForwardSpeedTask):
     """Narrow railed bridge: a convex 'log' walkway flanked by two guardrails set close together,
     so the channel between them CONSTRAINS THE ROBOT'S WIDTH -- a design must be narrow enough to
     fit between the rails to walk forward, a challenge dimension none of the other terrains impose.

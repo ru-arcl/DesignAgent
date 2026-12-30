@@ -1987,7 +1987,7 @@ def load_robogrammar_dependencies(repo_root: Path) -> Dict[str, Any]:
                 sys.path.insert(0, _d)
         import db_terrains  # type: ignore
         for _name in ("BeamsTask", "LooseGravelTask", "SlipperySlopeTask",
-                      "BalanceBeamTask", "BoulderFieldTask"):
+                      "NarrowBridgeTask", "BoulderFieldTask"):
             _cls = getattr(db_terrains, _name, None)
             if _cls is not None and not hasattr(tasks, _name):
                 setattr(tasks, _name, _cls)
